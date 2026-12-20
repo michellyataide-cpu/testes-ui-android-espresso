@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Minhas Tarefas</string>
+    <string name="hint_titulo">Título da tarefa</string>
+    <string name="btn_adicionar">Adicionar</string>
+    <string name="erro_titulo_vazio">Informe o título da tarefa</string>
+</resources>
